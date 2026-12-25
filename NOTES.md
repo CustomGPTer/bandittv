@@ -1,13 +1,10 @@
-Bandit TV 1.0.0
+Bandit TV 1.0.1
 
-The first release: a whole arcade of British fruit machines, on your TV.
+- Start can now be reached with Left and Right on the TV remote after putting money in, on all fourteen machines. Before, the arrows skipped over it and you had to press Up first.
+- Once a game starts, the arrows go straight back to working the reels.
+- The help along the bottom of the screen and How to play now say so.
 
-- Fourteen fruit machines in 3D, for fun credits only. Nothing to buy and nothing to win. For adults, 18+.
-- Four places to visit: a seafront arcade, a pub, a members' club and a late-night arcade.
-- Four machines made for the TV: Roller Rink, Chippy Tea, Night Owl and Curtain Call, with its second set of reels.
-- Play with the TV remote, a game controller, or phones over your Wi-Fi with no app to install.
-- Up to six players taking turns, contest night over three machines, and brass plates for the records.
-- Stereo sound, an idle light show, an optional PIN, and updates from torusapps.com.
+Your credit, records, players and settings are kept.
 
 Free, with no adverts and no tracking. Android 8 or later: Android TV, Google TV and Fire TV.
 More: https://torusapps.com/bandittv/
