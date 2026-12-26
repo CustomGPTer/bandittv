@@ -1,10 +1,8 @@
-Bandit TV 1.0.1
+Bandit TV 1.0.2: the remote always answers, even on a very slow TV.
 
-- Start can now be reached with Left and Right on the TV remote after putting money in, on all fourteen machines. Before, the arrows skipped over it and you had to press Up first.
-- Once a game starts, the arrows go straight back to working the reels.
-- The help along the bottom of the screen and How to play now say so.
+- On a slow TV, Bandit TV could stop answering the remote for several seconds while it opened or built an arcade, and Android could then close it. That's fixed: the 3D picture now waits for the TV to catch up.
+- Nothing looks or plays any differently.
 
 Your credit, records, players and settings are kept.
 
-Free, with no adverts and no tracking. Android 8 or later: Android TV, Google TV and Fire TV.
 More: https://torusapps.com/bandittv/
