@@ -1,8 +1,5 @@
-Bandit TV 1.0.2: the remote always answers, even on a very slow TV.
+## Bandit TV 1.0.3
 
-- On a slow TV, Bandit TV could stop answering the remote for several seconds while it opened or built an arcade, and Android could then close it. That's fixed: the 3D picture now waits for the TV to catch up.
-- Nothing looks or plays any differently.
+- The break reminder counts one sitting. After half an hour away it starts again, so yesterday's play no longer sets it off today
 
-Your credit, records, players and settings are kept.
-
-More: https://torusapps.com/bandittv/
+Installs over the earlier version and keeps everything.
