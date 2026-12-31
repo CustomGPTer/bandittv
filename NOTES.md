@@ -1,10 +1,9 @@
-Bandit TV 1.0.4: the right speed on slow TVs, and less for a 4K one to do.
+Bandit TV 1.0.5
 
-- On a slow TV the reels and lights keep their proper speed. They used to slow down along with the picture.
-- On TVs that run their apps in 4K, the arcade is drawn in 1080p and the TV scales it up.
-- A TV that shows 24, 25 or 30 pictures a second is no longer taken for a slow one and given a plainer arcade.
-- If an update was left without an answer and started again, the update box could jump back to the start while the new one was going in. It doesn't any more.
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- Choose yours in Settings > Language, or pick Automatic to follow your TV. Phones that join show the same language.
+- The lettering on the machines themselves stays as it was.
 
-Your credit, records, players and settings are kept.
+Installs over the earlier version and keeps your credit, records, players and settings.
 
-More: https://torusapps.com/bandittv/
+Details and downloads: https://torusapps.com/bandittv/
